@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Moses Mwangi</title>
+  
+  <!-------------Linking CSS Styles ----------->
+  <link rel="stylesheet" href="styles.css">
+
+   <!------------Linking Google Fonts  ------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+     <!---------- Linking Font Awesome Styles ------------>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!---------- Linking Website Icon ------------>
+    <link rel="icon" type="image/png" href="Images/moses-logo-icon.png">
+</head>
+<body>
+  <main>
+    <section class="header">
+      <nav>
+        <a href="index.html"><img src="Images/Logo.png" alt="Moses G Logo" class="logo-icon"></a>
+
+        <div class="nav-links" id="navLinks">
+           <i class="fa fa-times" aria-hidden="true" onclick="hideMenu()"></i>
+              <ul>
+                  
+                <li><a href="index.html">Home</a></li>
+                <li><a href="web-development.html">Services</a></li>
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="projects.html">Projects</a></li>
+                  <li><a href="blog.html">Blog</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+              </ul>
+          </div>
+            <i class="fa fa-bars" aria-hidden="true" onclick="showMenu()"></i>
+      </nav>
+
+      <!------ Hero Section ----->
+       <section class="hero-section">
+      <div class="row-hero">
+        <div class="hero-col">
+          <h2 class="hero-title">Hi 👋, I'm Moses Mwangi</h2>
+          <h3 class="hero-sub-title">Entreprenuer · Developer · Digital Partner</h3>
+          <p class="description">I partner with ambitious businesses and personal brands to create digital experiences that stand out in crowded markets. Through thoughtful design, strategic branding, and conversion-focused websites, I help clients establish authority, build trust, and accelerate their online growth. <br>
+          Every project is approached with creativity, attention to detail, and a commitment to delivering more value than expected.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="projects.html" class="hero-btn purple-btn">Explore Projects</a>
+            <a href="contact.html" class="hero-btn">Start A Conversation</a>
+          </div>
+
+        </div>
+
+        <div class="hero-col">
+          <img src="Images/Moses-Working-On-A-Laptop.jpeg" alt="Hero" class="hero-image">
+        </div>
+        
+      </div>
+    </section>
+      
+     <!--  <div class="textbox">
+        <h1>Designs That Grow Your Business</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eligendi hic neque at itaque officia aperiam minima <br> sapiente et blanditiis ex velit ipsum odit ullam a, vel tempora rem quasi quae?</p>
+        <a href="portfolio.html" class="hero-btn">View Our Portfolio</a>
+      </div> -->
+    </section>
+
+     <!------Our TopClass Services ----->
+    <section class="our-services">
+      <h1>Our TopClass Services</h1>
+      <p>Helping SMEs build visibility, credibility, and sustainable growth online.</p>
+
+      <div class="row">
+        <div class="our-services-col">
+          <img src="Images/web-design-concept-with-drawings.jpg" alt="Web Development Visual">
+          <h3>Web Design & Development</h3>
+          <p>Your website should do more than look good—it should help your business grow. I create fast, responsive, and professionally designed websites that build trust, showcase your services, and guide visitors toward taking action.</p>
+        </div>
+        <div class="our-services-col">
+          <img src="Images/Blogging-dominos.jpg" alt="bloging Visual">
+          <h3>Copywriting & Content Creation</h3>
+          <p>Great design gets attention, but great messaging drives results. I craft clear, compelling content that communicates your value, strengthens your brand, and encourages potential customers to take the next step.
+
+          </p>
+        </div>
+        <div class="our-services-col">
+          <img src="Images/SEO-Concept-Visual.jpg" alt="SEO & Maintenance">
+          <h3>SEO & Website Growth</h3>
+          <p>A great website is only effective when people can find it. Through SEO best practices, website optimization, and ongoing improvements, I help businesses increase their visibility, improve search rankings, and attract more qualified visitors.</p>
+        </div>
+      </div>
+    </section>
+
+    <!------ Our Principles & Values ----->
+    <section class="services">
+      <h1>Our Principles & Values</h1>
+      <p>The beliefs that guide every project, decision, and partnership.</p>
+
+      <div class="row">
+        <div class="course-col">
+          <h3>Consistent Action Wins</h3>
+          <p class="description-services">I believe meaningful results come from discipline, consistency, and showing up every day—even when motivation fades. Success isn't built through shortcuts or overnight wins. Whether in business, content creation, or personal growth, small actions repeated over time create extraordinary outcomes.</p>
+        </div>
+        <div class="course-col">
+          <h3>Create Impact Before Income</h3>
+          <p class="description-services">Business is about more than making money—it's about solving real problems and creating value for people. Every project I take on is focused on helping businesses grow, improve their online presence, and achieve meaningful results. When you create genuine impact, sustainable success naturally follows.</p>
+        </div>
+        <div class="course-col">
+          <h3>Learn, Adapt & Build</h3>
+          <p class="description-services">The world is constantly changing, and those who continue learning stay ahead. I believe in curiosity, continuous improvement, and long-term thinking. By embracing new ideas, technologies, and opportunities, we can build solutions that remain relevant, effective, and valuable for years to come.</p>
+        </div>
+      </div>
+
+    <!--   <div class="row">
+        <div class="course-col">
+          <h3>Wordpress Websites & Maintenance</h3>
+          <p class="description-services">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora ea repudiandae tempore. Illo reprehenderit soluta asperiores dolore dicta excepturi aut quas? Recusandae, aut reprehenderit? Quaerat nulla doloremque placeat maiores quos.</p>
+        </div>
+        <div class="course-col">
+          <h3>UI/UX Design</h3>
+          <p class="description-services">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora ea repudiandae tempore. Illo reprehenderit soluta asperiores dolore dicta excepturi aut quas? Recusandae, aut reprehenderit? Quaerat nulla doloremque placeat maiores quos.</p>
+        </div>
+        <div class="course-col">
+          <h3>Website Redesign</h3>
+          <p class="description-services">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora ea repudiandae tempore. Illo reprehenderit soluta asperiores dolore dicta excepturi aut quas? Recusandae, aut reprehenderit? Quaerat nulla doloremque placeat maiores quos.</p>
+        </div>
+      </div> -->
+    </section>
+     
+    <!------ Landing Page Section ----->
+   <!--  <section class="hero-section">
+      <div class="section-content">
+        <div class="hero-details">
+          <h2 class="hero-title">Hi, I'm Moses Mwangi</h2>
+          <h3 class="hero-sub-title">Developer · Strategist · Designer</h3>
+          <p class="description">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nulla delectus, pariatur qui, eaque a laborum hic ut commodi incidunt perferendis, optio deleniti.</p>
+          <div class="buttons">
+            <a href="portfolio.html" class="button">View Porfolio</a>
+            <a href="contact.html" class="button">Contact Us</a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <img src="Images/Moses-Working-On-A-Laptop.jpeg" alt="Hero" class="hero-image">
+        </div>
+      </div>
+    </section> -->
+
+      <!------About Me ----->
+    <section class="hero-section">
+      <div class="row">
+         <div class="hero-col">
+          <img src="Images/Moses-Staring-on-a-computer.jpeg" alt="Hero" class="hero-image">
+        </div>
+
+        <div class="hero-col">
+          <h2 class="hero-title">About Me</h2>
+          <h3 class="hero-sub-title">Entreprenuership · Web Development · SEO</h3>
+          <p class="description">I help businesses grow online today while working toward a bigger mission: building a future where more people have the skills, mindset, and opportunities to succeed in a rapidly changing world. <br>
+          Through web design, content creation, and entrepreneurship, I share lessons on growth, discipline, and taking ownership of your future. My goal is not only to help businesses scale but also to inspire the next generation of builders, creators, and problem-solvers. <br>
+         I believe nobody is coming to save you. The future belongs to those who take action, learn continuously, and build relentlessly. That's the mindset I bring to every project, every piece of content, and every goal I pursue.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#" class="hero-btn purple-btn">See My Work</a>
+            <a href="#" class="hero-btn">Start A Conversation</a>
+          </div>
+        
+        </div>
+      </div>
+    </section>
+
+     <!------Testimonials ----->
+     <section class="testmonials">
+      <h1>Voices of Success</h1>
+      <p>Helping businesses build credibility, attract customers, and grow online.</p>
+
+      <div class="row">
+        <div class="testimonials-col">
+          <img src="Images/user1.jpg" alt="The 1st Testimonial">
+
+          <div>
+            <p>"Before working with Moses, our online presence didn't match the quality of our services. He took the time to understand our business, communicate every step clearly, and create a website that looks professional and builds trust with potential clients."
+            <h3>Christine Berlers | GreenDoctors Limited</h3>
+
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-o"></i>
+          
+          </div>
+        </div>
+
+        <div class="testimonials-col">
+          <img src="Images/user2.jpg" alt="The 2st Testimonial">
+
+          <div>
+            <p>"We wanted a website that would help us stand out and attract more customers, and Moses delivered exactly that. His attention to detail, strategic thinking, and willingness to go the extra mile made the entire process smooth and stress-free to reach new customers."
+            </p>
+            <h3>Jack Ndewa | Usafi Dental Service </h3>
+
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half-o"></i>
+          
+          </div>
+        </div>
+      </div>
+     </section>
+
+     <!------CTA ----->
+     <section class="cta">
+      <h1>Ready To Build <br>Your Next Revenue Generator?</h1>
+
+      <div class="buttons">
+      <a href="#" class="hero-btn cta-btn">Explore Projects</a>
+      <a href="#" class="hero-btn cta-btn">Start A Conversation</a>
+      </div>
+     </section>
+
+     <!------Footer ----->
+     <!-- <section class="footer">
+      <h4>About Us</h4>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+      <br>
+      Vel ab soluta nam accusantium cum eaque nisi magni tempora eligendi nesciunt. 
+      <br>Assumenda cum totam unde dolor debitis magni accusamus placeat numquam!</p>
+
+      <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-linkedin"></i>
+        <i class="fa fa-instagram"></i>
+      </div>
+      Made with <i class="fa fa-heart-o"></i> By Moses Mwangi | Web Designer & Developer
+     </section> -->
+      
+      <!------Footer V3 ----->
+      <section class="footer-v3">
+        <div class="footer-row">
+          <div class="footer-col">
+            <img src="Images/Logo.png" alt="Moses G Logo" class="footer-logo">
+            <p>I help businesses grow online today while working toward a bigger mission: building a future where more people have the skills, mindset, and opportunities to succeed in a rapidly changing world.</p>
+          </div>
+
+          <div class="footer-col">
+            <h2>Quick Links</h2>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="footer-icons">
+              <a href="#"><i class="fa fa-facebook"></i></a>
+              <a href="#"><i class="fa fa-twitter"></i></a>
+              <a href="#"><i class="fa fa-linkedin"></i></a>
+              <a href="#"><i class="fa fa-instagram"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h2>Our Services</h2>
+            <ul>
+              <li><a href="#">Web Design & Development</a></li>
+              <li><a href="#">Copywriting & Content Creation</a></li>
+              <li><a href="#">SEO & Website Growth</a></li>
+              <li><a href="#">Branding Kits</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h2>Contact</h2>
+            <ul class="contact-list">
+              <li><i class="fa fa-phone"></i> 0771 671502</li>
+              <li><i class="fa fa-envelope"></i> info@mosesmwangi.co.ke</li>
+              <li><i class="fa fa-map-marker"></i> Nairobi, Kenya</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Moses Mwangi | Web Designer & Developer | Entreprenuer</p>
+        </div>
+      </section>
+
+      <!---------Linking Script File------->
+     <script src="script.js"></script>
+
+  </main>
+  
+</body>
+</html>

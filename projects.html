@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Design Projects & Case Studies in Kenya | Moses Mwangi</title>
+  
+  <!-------------Linking CSS Styles ----------->
+  <link rel="stylesheet" href="styles.css">
+
+   <!------------Linking Google Fonts  ------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+     <!---------- Linking Font Awesome Styles ------------>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!---------- Linking Website Icon ------------>
+    <link rel="icon" type="image/png" href="Images/moses-logo-icon.png">
+</head>
+<body>
+  <main>
+    <section class="sub-header-projects">
+      <nav>
+        <a href="index.html"><img src="Images/Logo.png" alt="Moses G Logo"></a>
+
+        <div class="nav-links" id="navLinks">
+           <i class="fa fa-times" aria-hidden="true" onclick="hideMenu()"></i>
+              <ul>
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="web-development.html">Services</a></li>
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="projects.html">Projects</a></li>
+                  <li><a href="blog.html">Blog</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+              </ul>
+          </div>
+            <i class="fa fa-bars" aria-hidden="true" onclick="showMenu()"></i>
+      </nav>
+     <h1>Selected Work</h1>
+    </section>
+
+    <!------Projects Intro + Filter + Grid ----->
+    <section class="projects-section">
+      <p class="section-intro">These aren't mockups dressed up to look like client work. Each project below was built for a real business that had a real problem: an online presence that didn't match the quality of what they actually offered. Here's a look at how that gap got closed.</p>
+
+      <!------Filter Tabs ----->
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web-design">Web Design & Development</button>
+        <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+      </div>
+
+      <!------Projects Grid ----->
+      <div class="projects-grid">
+
+        <!-- Project 1: GreenDoctors Limited -->
+        <div class="project-col" data-category="web-design">
+          <div class="project-image">
+            <!-- TODO: Replace with real screenshot, e.g. Images/greendoctors-project.jpg -->
+            <img src="Images/web-design-concept-with-drawings.jpg" alt="GreenDoctors Limited website screenshot">
+          </div>
+          <div class="project-content">
+            <span class="project-category-tag">Web Design & Development</span>
+            <h3>GreenDoctors Limited</h3>
+            <p class="project-description">GreenDoctors Limited needed a website that matched the professionalism of their service, not just an online flyer. I designed and built a clean, fast, mobile-responsive site that clearly communicates what they do and makes it effortless for new clients to get in touch. The result is a digital presence that builds trust before the first conversation even happens.</p>
+
+            <div class="project-tools">
+              <span class="tool-tag">HTML5</span>
+              <span class="tool-tag">CSS3</span>
+              <span class="tool-tag">JavaScript</span>
+            </div>
+
+            <blockquote class="project-quote">
+              "Before working with Moses, our online presence didn't match the quality of our services. He took the time to understand our business, communicate every step clearly, and create a website that looks professional and builds trust with potential clients."
+              <cite>— Christine Berlers, GreenDoctors Limited</cite>
+            </blockquote>
+
+            <!-- TODO: Replace # with the live site URL -->
+            <a href="#" class="project-btn" target="_blank" rel="noopener">Visit Site</a>
+          </div>
+        </div>
+
+        <!-- Project 2: Usafi Dental Service -->
+        <div class="project-col" data-category="healthcare">
+          <div class="project-image">
+            <!-- TODO: Replace with real screenshot, e.g. Images/usafi-dental-project.jpg -->
+            <img src="Images/SEO-Concept-Visual.jpg" alt="Usafi Dental Service website screenshot">
+          </div>
+          <div class="project-content">
+            <span class="project-category-tag">Healthcare</span>
+            <h3>Usafi Dental Service</h3>
+            <p class="project-description">Usafi Dental Service wanted a website that felt as trustworthy as the care they provide in person, one that could turn local searches into booked appointments. I built a responsive site centered on clarity, credibility, and a clear path to contact, answering a patient's questions before they even have to ask.</p>
+
+            <div class="project-tools">
+              <span class="tool-tag">HTML5</span>
+              <span class="tool-tag">CSS3</span>
+              <span class="tool-tag">JavaScript</span>
+            </div>
+
+            <blockquote class="project-quote">
+              "We wanted a website that would help us stand out and attract more customers, and Moses delivered exactly that. His attention to detail, strategic thinking, and willingness to go the extra mile made the entire process smooth and stress-free."
+              <cite>— Jack Ndewa, Usafi Dental Service</cite>
+            </blockquote>
+
+            <!-- TODO: Replace # with the live site URL -->
+            <a href="#" class="project-btn" target="_blank" rel="noopener">Visit Site</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!------CTA ----->
+    <section class="cta">
+      <h1>Ready To See Your Business <br>Featured Here Next?</h1>
+
+      <div class="buttons">
+        <a href="contact.html" class="hero-btn cta-btn">Start A Conversation</a>
+        <a href="web-development.html" class="hero-btn cta-btn">View Services</a>
+      </div>
+    </section>
+
+    <!------Footer V3 ----->
+    <section class="footer-v3">
+      <div class="footer-row">
+        <div class="footer-col">
+          <img src="Images/Logo.png" alt="Moses G Logo" class="footer-logo">
+          <p>I help businesses grow online today while working toward a bigger mission: building a future where more people have the skills, mindset, and opportunities to succeed in a rapidly changing world.</p>
+        </div>
+
+        <div class="footer-col">
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div class="footer-icons">
+            <a href="#"><i class="fa fa-facebook"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+            <a href="#"><i class="fa fa-linkedin"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h2>Our Services</h2>
+          <ul>
+            <li><a href="web-development.html">Web Design & Development</a></li>
+            <li><a href="#">Copywriting & Content Creation</a></li>
+            <li><a href="seo-service.html">SEO & Website Growth</a></li>
+            <li><a href="#">Branding Kits</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>Contact</h2>
+          <ul class="contact-list">
+            <li><i class="fa fa-phone"></i> 0771 671502</li>
+            <li><i class="fa fa-envelope"></i> info@mosesmwangi.co.ke</li>
+            <li><i class="fa fa-map-marker"></i> Nairobi, Kenya</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Moses Mwangi | Web Designer & Developer | Entreprenuer</p>
+      </div>
+    </section>
+
+    <!---------Linking Script File------->
+    <script src="script.js"></script>
+  </main>
+
+</body>
+</html>
